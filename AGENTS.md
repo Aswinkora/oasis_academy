@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All editable academy details (contact info, classes, timetable, teachers, testimonials) live in `src/config/academy.ts`, and gallery photos in `src/config/gallery.ts`; components read from there so the owner can update content in one place.
+- Values still awaiting real info are written as `[bracketed placeholders]` and rendered through `Editable`, which marks them visually; never replace them with invented details.
+- Admission enquiries are validated by the shared zod schema in `src/lib/enquiry.ts` (client and server) and inserted by a public server function; the table allows anonymous INSERT only, so visitors can never read submissions.

@@ -1,0 +1,213 @@
+/**
+ * OASIS ACADEMY — all editable website details live in this one file.
+ *
+ * Anything wrapped in [square brackets] is a placeholder that still needs real
+ * information. Placeholders are shown on the site with a dashed gold underline
+ * so they are easy to spot. Replace the text inside the quotes to update the site.
+ */
+
+export const academy = {
+  name: "OASIS ACADEMY",
+  shortName: "Oasis Academy",
+  tagline: "Learn Today. Lead Tomorrow.",
+  intro:
+    "A focused tuition centre for students of Classes 5 to 10, where clear concepts, steady practice and personal care help every learner grow in confidence.",
+
+  contact: {
+    address: "[Academy address — street, area, city, PIN code]",
+    phone: "[Phone number]",
+    /** Digits only with country code, e.g. "919876543210". Leave empty until available. */
+    whatsappNumber: "",
+    whatsappDisplay: "[WhatsApp number]",
+    email: "[Email address]",
+    openingHours: [
+      { days: "[Monday – Friday]", time: "[Opening time – Closing time]" },
+      { days: "[Saturday]", time: "[Opening time – Closing time]" },
+      { days: "[Sunday]", time: "[Open / Closed]" },
+    ],
+    /** Place name or full address used for the Google Map. Leave empty to show a placeholder. */
+    mapQuery: "",
+  },
+
+  whatsappMessage: "Hello Oasis Academy, I would like to know more about admissions.",
+
+  social: [
+    { label: "Facebook", href: "" },
+    { label: "Instagram", href: "" },
+    { label: "YouTube", href: "" },
+  ],
+} as const;
+
+export type ClassInfo = {
+  grade: number;
+  title: string;
+  stage: string;
+  description: string;
+  subjects: string[];
+  highlights: string[];
+};
+
+/** Edit subjects and descriptions for each class here. */
+export const classes: ClassInfo[] = [
+  {
+    grade: 5,
+    title: "Class 5",
+    stage: "Foundation",
+    description:
+      "Building strong basics in reading, numbers and curiosity, with gentle guidance and lots of encouragement.",
+    subjects: ["Mathematics", "English", "Science", "Social Studies"],
+    highlights: ["Strong number sense", "Reading & writing practice", "Activity-based learning"],
+  },
+  {
+    grade: 6,
+    title: "Class 6",
+    stage: "Foundation",
+    description:
+      "A smooth step into middle school with clear explanations of new topics and good study habits.",
+    subjects: ["Mathematics", "English", "Science", "Social Studies"],
+    highlights: ["Concept clarity", "Note-making skills", "Weekly practice"],
+  },
+  {
+    grade: 7,
+    title: "Class 7",
+    stage: "Middle School",
+    description:
+      "Deeper understanding of maths and science through examples, practice sheets and regular review.",
+    subjects: ["Mathematics", "English", "Science", "Social Studies"],
+    highlights: ["Problem-solving practice", "Chapter-wise tests", "Doubt sessions"],
+  },
+  {
+    grade: 8,
+    title: "Class 8",
+    stage: "Middle School",
+    description:
+      "Preparing for higher classes with stronger fundamentals in algebra, geometry and science concepts.",
+    subjects: ["Mathematics", "English", "Science", "Social Studies"],
+    highlights: ["Algebra & geometry focus", "Science concepts", "Revision schedules"],
+  },
+  {
+    grade: 9,
+    title: "Class 9",
+    stage: "Secondary",
+    description:
+      "Laying the groundwork for board exams with a structured syllabus plan and consistent testing.",
+    subjects: ["Mathematics", "Science", "English", "Social Science"],
+    highlights: ["Board-ready foundations", "Regular unit tests", "Progress reviews"],
+  },
+  {
+    grade: 10,
+    title: "Class 10",
+    stage: "Board Year",
+    description:
+      "Focused board exam preparation with full-syllabus revision, practice papers and exam strategy.",
+    subjects: ["Mathematics", "Science", "English", "Social Science"],
+    highlights: ["Previous-year papers", "Mock exams", "Exam-time strategy"],
+  },
+];
+
+/** Timetable placeholders — replace with real batches, days and timings. */
+export type TimetableRow = {
+  classLevel: string;
+  batch: string;
+  days: string;
+  time: string;
+  subjects: string;
+};
+
+export const timetable: TimetableRow[] = classes.flatMap((c) => [
+  {
+    classLevel: c.title,
+    batch: "[Batch A — Morning]",
+    days: "[Days, e.g. Mon / Wed / Fri]",
+    time: "[Start time – End time]",
+    subjects: c.subjects.slice(0, 2).join(", "),
+  },
+  {
+    classLevel: c.title,
+    batch: "[Batch B — Evening]",
+    days: "[Days, e.g. Tue / Thu / Sat]",
+    time: "[Start time – End time]",
+    subjects: c.subjects.slice(2).join(", "),
+  },
+]);
+
+/** Teacher profiles — placeholders until real details and photos are provided. */
+export type Teacher = {
+  name: string;
+  subjects: string;
+  qualification: string;
+  experience: string;
+  /** Imported photo URL. Leave undefined to show the initials placeholder. */
+  photo?: string;
+};
+
+export const teachers: Teacher[] = [
+  {
+    name: "[Teacher name]",
+    subjects: "[Mathematics]",
+    qualification: "[Qualification, e.g. M.Sc., B.Ed.]",
+    experience: "[Years of teaching experience]",
+  },
+  {
+    name: "[Teacher name]",
+    subjects: "[Science]",
+    qualification: "[Qualification]",
+    experience: "[Years of teaching experience]",
+  },
+  {
+    name: "[Teacher name]",
+    subjects: "[English]",
+    qualification: "[Qualification]",
+    experience: "[Years of teaching experience]",
+  },
+  {
+    name: "[Teacher name]",
+    subjects: "[Social Studies]",
+    qualification: "[Qualification]",
+    experience: "[Years of teaching experience]",
+  },
+];
+
+/**
+ * Testimonials — these are placeholders, not real reviews.
+ * Replace with genuine feedback (with permission) and set `isPlaceholder: false`.
+ */
+export type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  isPlaceholder: boolean;
+};
+
+export const testimonials: Testimonial[] = [
+  {
+    quote: "[Add a genuine quote from a parent about their child's experience at Oasis Academy.]",
+    name: "[Parent name]",
+    role: "[Parent of a Class 8 student]",
+    isPlaceholder: true,
+  },
+  {
+    quote: "[Add a genuine quote from a student about how the classes helped them.]",
+    name: "[Student name]",
+    role: "[Class 10 student]",
+    isPlaceholder: true,
+  },
+  {
+    quote: "[Add another genuine quote from a parent or student.]",
+    name: "[Name]",
+    role: "[Parent / Student, Class]",
+    isPlaceholder: true,
+  },
+];
+
+/** Returns true for values still written as [placeholder]. */
+export function isPlaceholder(value: string | undefined | null): boolean {
+  if (!value) return true;
+  return /^\[.*\]$/.test(value.trim());
+}
+
+export function whatsappLink(message: string = academy.whatsappMessage): string {
+  const text = encodeURIComponent(message);
+  const number = academy.contact.whatsappNumber.replace(/\D/g, "");
+  return number ? `https://wa.me/${number}?text=${text}` : `https://wa.me/?text=${text}`;
+}
