@@ -61,7 +61,7 @@ export function GalleryGrid({ limit, showFilters = true }: { limit?: number; sho
       </ul>
 
       <Dialog open={!!active} onOpenChange={(o) => !o && setActive(null)}>
-        <DialogContent className="max-w-4xl overflow-hidden border-0 bg-card p-0">
+        <DialogContent className="max-w-4xl overflow-hidden border-0 bg-card p-0 [&>button]:rounded-full [&>button]:bg-card [&>button]:p-1.5 [&>button]:opacity-100 [&>button]:shadow-soft">
           <DialogTitle className="sr-only">{active?.caption}</DialogTitle>
           {active ? (
             <figure>

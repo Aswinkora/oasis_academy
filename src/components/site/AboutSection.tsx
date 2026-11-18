@@ -44,7 +44,7 @@ export function AboutSection({ showLink = true }: { showLink?: boolean }) {
         <div>
           <SectionHeading
             align="left"
-            eyebrow="About us"
+            eyebrow={showLink ? "About us" : "Who we are"}
             title={
               <>
                 A place where students <span className="underline-gold">understand</span>, not just memorise
