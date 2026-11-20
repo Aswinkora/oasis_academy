@@ -87,7 +87,7 @@ export function EnquiryForm({ defaultClass }: { defaultClass?: number | undefine
     return (
       <div
         role="status"
-        className="animate-rise flex flex-col items-center rounded-3xl border bg-card p-10 text-center shadow-lift"
+        className="animate-rise flex flex-col items-center rounded-xl border bg-card p-10 text-center"
       >
         <span className="flex h-16 w-16 items-center justify-center rounded-full bg-gold-soft">
           <CheckCircle2 className="h-9 w-9 text-success" aria-hidden="true" />
@@ -96,7 +96,7 @@ export function EnquiryForm({ defaultClass }: { defaultClass?: number | undefine
         <p className="mt-3 max-w-md text-muted-foreground">
           We've received your details. Our team will contact you soon using your preferred contact method.
         </p>
-        <Button variant="outline-navy" size="pill" className="mt-6" onClick={() => setStatus("idle")}>
+        <Button variant="outline-primary" size="pill" className="mt-6" onClick={() => setStatus("idle")}>
           Send another enquiry
         </Button>
       </div>
@@ -110,7 +110,7 @@ export function EnquiryForm({ defaultClass }: { defaultClass?: number | undefine
     <form
       noValidate
       onSubmit={onSubmit}
-      className="rounded-3xl border bg-card p-6 shadow-lift sm:p-8"
+      className="rounded-xl border bg-card p-6 sm:p-8"
       aria-describedby="enq-intro"
     >
       <p id="enq-intro" className="text-sm text-muted-foreground">

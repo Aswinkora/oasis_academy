@@ -48,13 +48,13 @@ function AdmissionPage() {
             <h2 className="text-2xl font-semibold text-primary">How admission works</h2>
             <ol className="mt-6 space-y-4">
               {steps.map((s, i) => (
-                <li key={s.title} className="flex gap-4 rounded-2xl border bg-card p-5 shadow-soft">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gradient-gold font-display text-lg font-semibold text-gold-foreground">
+                <li key={s.title} className="flex gap-4 rounded-xl border bg-card p-5">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gold font-display text-lg font-semibold text-gold-foreground">
                     {i + 1}
                   </span>
                   <div>
                     <h3 className="flex items-center gap-2 font-sans text-base font-semibold text-primary">
-                      <s.icon className="h-4 w-4 text-navy-soft" aria-hidden="true" /> {s.title}
+                      <s.icon className="h-4 w-4 text-primary-soft" aria-hidden="true" /> {s.title}
                     </h3>
                     <p className="mt-1 text-sm text-muted-foreground">{s.text}</p>
                   </div>

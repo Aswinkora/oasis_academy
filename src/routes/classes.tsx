@@ -40,7 +40,7 @@ function ClassesPage() {
             <li key={c.grade}>
               <a
                 href={`#class-${c.grade}`}
-                className="inline-flex rounded-full border border-primary-foreground/25 bg-primary-foreground/5 px-4 py-2 text-sm font-medium transition-colors hover:border-gold hover:text-gold"
+                className="inline-flex rounded-md border border-primary/20 bg-card px-4 py-2 text-sm font-medium text-primary transition-colors hover:border-primary"
               >
                 {c.title}
               </a>
@@ -51,25 +51,21 @@ function ClassesPage() {
 
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl space-y-8 px-4 sm:px-6 lg:px-8">
-          {classes.map((c, i) => (
+          {classes.map((c) => (
             <article
               key={c.grade}
               id={`class-${c.grade}`}
-              className="reveal grid scroll-mt-28 gap-8 overflow-hidden rounded-[2rem] border bg-card p-6 shadow-soft sm:p-10 md:grid-cols-[200px_1fr]"
+              className="reveal grid scroll-mt-28 gap-8 overflow-hidden rounded-xl border bg-card p-6 sm:p-10 md:grid-cols-[200px_1fr]"
             >
               <div
-                className={
-                  i % 2 === 0
-                    ? "flex flex-col items-center justify-center rounded-3xl bg-gradient-navy p-6 text-center text-primary-foreground"
-                    : "flex flex-col items-center justify-center rounded-3xl bg-gradient-gold p-6 text-center text-gold-foreground"
-                }
+                className="flex flex-col items-center justify-center rounded-lg bg-secondary p-6 text-center text-primary"
               >
                 <span className="text-xs font-semibold uppercase tracking-[0.2em] opacity-80">Class</span>
-                <span className="font-display text-7xl font-semibold leading-none">{c.grade}</span>
+                <span className="font-display text-7xl font-medium leading-none text-gold">{c.grade}</span>
                 <span className="mt-2 text-sm font-medium opacity-90">{c.stage}</span>
               </div>
               <div>
-                <h2 className="text-3xl font-semibold text-primary">{c.title}</h2>
+                <h2 className="text-3xl font-medium text-primary">{c.title}</h2>
                 <p className="mt-3 text-base leading-relaxed text-muted-foreground">{c.description}</p>
                 <div className="mt-6 grid gap-6 sm:grid-cols-2">
                   <div>
@@ -100,9 +96,6 @@ function ClassesPage() {
                     <Link to="/admission" search={{ class: c.grade }}>
                       Enquire for {c.title} <ArrowRight />
                     </Link>
-                  </Button>
-                  <Button asChild variant="outline-navy" size="pill">
-                    <Link to="/timetable">See timings</Link>
                   </Button>
                 </div>
               </div>

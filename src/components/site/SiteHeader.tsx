@@ -24,7 +24,7 @@ export function SiteHeader() {
       className={cn(
         "sticky top-0 z-40 w-full border-b transition-all duration-300",
         scrolled
-          ? "border-border bg-background/90 shadow-soft backdrop-blur-md"
+          ? "border-border bg-background/95 backdrop-blur-md"
           : "border-transparent bg-background",
       )}
     >
@@ -37,8 +37,8 @@ export function SiteHeader() {
               key={l.to}
               to={l.to}
               activeOptions={{ exact: l.to === "/" }}
-              className="rounded-full px-4 py-2 text-sm font-medium text-foreground/80 transition-colors hover:bg-secondary hover:text-primary"
-              activeProps={{ className: "bg-secondary text-primary" }}
+              className="px-3 py-2 text-sm font-medium text-foreground/70 underline-offset-[10px] decoration-gold decoration-2 transition-colors hover:text-primary"
+              activeProps={{ className: "text-primary underline" }}
             >
               {l.label}
             </Link>
@@ -53,7 +53,7 @@ export function SiteHeader() {
 
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger asChild>
-            <Button variant="outline-navy" size="icon" className="lg:hidden" aria-label="Open menu">
+            <Button variant="outline-primary" size="icon" className="lg:hidden" aria-label="Open menu">
               <Menu />
             </Button>
           </SheetTrigger>
@@ -80,7 +80,7 @@ export function SiteHeader() {
               <Button asChild variant="gold" size="xl" onClick={() => setOpen(false)}>
                 <Link to="/admission">Admission Enquiry</Link>
               </Button>
-              <Button asChild variant="outline-navy" size="xl" onClick={() => setOpen(false)}>
+              <Button asChild variant="outline-primary" size="xl" onClick={() => setOpen(false)}>
                 <Link to="/contact">
                   <Phone /> Contact us
                 </Link>

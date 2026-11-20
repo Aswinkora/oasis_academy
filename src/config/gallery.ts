@@ -1,4 +1,5 @@
 import hero from "@/assets/oasis-hero.jpg.asset.json";
+import heroTeacher from "@/assets/oasis-hero-teacher.jpg.asset.json";
 import about from "@/assets/oasis-about.jpg.asset.json";
 import science from "@/assets/oasis-gallery-science.jpg.asset.json";
 import study from "@/assets/oasis-gallery-study.jpg.asset.json";
@@ -6,7 +7,7 @@ import doubt from "@/assets/oasis-gallery-doubt.jpg.asset.json";
 import event from "@/assets/oasis-gallery-event.jpg.asset.json";
 
 export const images = {
-  hero: hero.url,
+  hero: heroTeacher.url,
   about: about.url,
 };
 

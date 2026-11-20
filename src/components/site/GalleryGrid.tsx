@@ -40,7 +40,7 @@ export function GalleryGrid({ limit, showFilters = true }: { limit?: number; sho
             <button
               type="button"
               onClick={() => setActive(g)}
-              className="group relative block h-full w-full overflow-hidden rounded-3xl bg-muted text-left shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="group relative block h-full w-full overflow-hidden rounded-xl bg-muted text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               aria-label={`View photo: ${g.caption}`}
             >
               <img
@@ -49,7 +49,7 @@ export function GalleryGrid({ limit, showFilters = true }: { limit?: number; sho
                 loading="lazy"
                 className="aspect-[4/3] h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-gradient-to-t from-navy-deep/85 to-transparent p-5 pt-16">
+              <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 bg-gradient-to-t from-primary-deep/85 to-transparent p-5 pt-16">
                 <span className="font-display text-lg font-semibold text-primary-foreground">{g.caption}</span>
                 <span className="rounded-full bg-gold px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold-foreground">
                   {g.category}

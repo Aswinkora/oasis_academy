@@ -105,32 +105,6 @@ export const classes: ClassInfo[] = [
   },
 ];
 
-/** Timetable placeholders — replace with real batches, days and timings. */
-export type TimetableRow = {
-  classLevel: string;
-  batch: string;
-  days: string;
-  time: string;
-  subjects: string;
-};
-
-export const timetable: TimetableRow[] = classes.flatMap((c) => [
-  {
-    classLevel: c.title,
-    batch: "[Batch A — Morning]",
-    days: "[Days, e.g. Mon / Wed / Fri]",
-    time: "[Start time – End time]",
-    subjects: c.subjects.slice(0, 2).join(", "),
-  },
-  {
-    classLevel: c.title,
-    batch: "[Batch B — Evening]",
-    days: "[Days, e.g. Tue / Thu / Sat]",
-    time: "[Start time – End time]",
-    subjects: c.subjects.slice(2).join(", "),
-  },
-]);
-
 /** Teacher profiles — placeholders until real details and photos are provided. */
 export type Teacher = {
   name: string;

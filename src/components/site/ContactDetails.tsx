@@ -30,7 +30,7 @@ export function ContactDetails() {
   return (
     <div className="space-y-4">
       {items.map((it) => (
-        <div key={it.label} className="flex gap-4 rounded-2xl border bg-card p-5 shadow-soft">
+        <div key={it.label} className="flex gap-4 rounded-xl border bg-card p-5">
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gold-soft text-primary">
             <it.icon className="h-5 w-5" aria-hidden="true" />
           </span>
@@ -49,7 +49,7 @@ export function ContactDetails() {
         </div>
       ))}
 
-      <div className="flex gap-4 rounded-2xl border bg-card p-5 shadow-soft">
+      <div className="flex gap-4 rounded-xl border bg-card p-5">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-gold-soft text-primary">
           <Clock className="h-5 w-5" aria-hidden="true" />
         </span>
@@ -73,7 +73,7 @@ export function MapEmbed() {
   const q = academy.contact.mapQuery;
   if (!q) {
     return (
-      <div className="flex h-full min-h-80 flex-col items-center justify-center gap-3 rounded-3xl border-2 border-dashed border-gold/60 bg-secondary p-8 text-center">
+      <div className="flex h-full min-h-80 flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-gold/60 bg-secondary p-8 text-center">
         <MapPin className="h-10 w-10 text-gold" aria-hidden="true" />
         <p className="font-display text-xl font-semibold text-primary">Google Map location</p>
         <p className="max-w-xs text-sm text-muted-foreground">
@@ -86,7 +86,7 @@ export function MapEmbed() {
     <iframe
       title="Oasis Academy location on Google Maps"
       src={`https://www.google.com/maps?q=${encodeURIComponent(q)}&output=embed`}
-      className="h-full min-h-80 w-full rounded-3xl border shadow-soft"
+      className="h-full min-h-80 w-full rounded-xl border"
       loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
     />

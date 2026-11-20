@@ -6,7 +6,7 @@ import { SectionHeading } from "./SectionHeading";
 
 export function TeachersSection() {
   return (
-    <section className="bg-secondary py-20 sm:py-24">
+    <section className="bg-secondary py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Our teachers"
@@ -17,25 +17,25 @@ export function TeachersSection() {
           {teachers.map((t, i) => (
             <article
               key={i}
-              className="reveal overflow-hidden rounded-3xl border bg-card shadow-soft transition-all hover:-translate-y-1 hover:shadow-lift"
+              className="reveal overflow-hidden rounded-xl border bg-card"
             >
               <div className="relative flex aspect-[4/3] items-center justify-center bg-muted">
                 {t.photo ? (
                   <img src={t.photo} alt={t.name} className="h-full w-full object-cover" loading="lazy" />
                 ) : (
                   <div className="flex flex-col items-center gap-2 text-muted-foreground">
-                    <span className="flex h-20 w-20 items-center justify-center rounded-full border-2 border-dashed border-gold bg-card">
-                      <UserRound className="h-9 w-9 text-navy-soft" aria-hidden="true" />
+                    <span className="flex h-20 w-20 items-center justify-center rounded-full border border-gold/60 bg-card">
+                      <UserRound className="h-9 w-9 text-primary-soft" aria-hidden="true" />
                     </span>
                     <span className="text-xs font-medium">Photo coming soon</span>
                   </div>
                 )}
               </div>
               <div className="p-6">
-                <h3 className="text-lg font-semibold text-primary">
+                <h3 className="text-lg font-medium text-primary">
                   <Editable value={t.name} />
                 </h3>
-                <p className="mt-1 text-sm font-medium text-navy-soft">
+                <p className="mt-1 text-sm font-medium text-primary-soft">
                   <Editable value={t.subjects} />
                 </p>
                 <p className="mt-3 flex items-start gap-2 text-sm text-muted-foreground">

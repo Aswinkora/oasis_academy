@@ -17,25 +17,18 @@ export function SectionHeading({
   className?: string;
 }) {
   return (
-    <div
-      className={cn(
-        "reveal max-w-2xl",
-        align === "center" ? "mx-auto text-center" : "text-left",
-        className,
-      )}
-    >
+    <div className={cn("reveal max-w-2xl", align === "center" ? "mx-auto text-center" : "text-left", className)}>
       <p
         className={cn(
-          "inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em]",
-          light ? "text-gold" : "text-navy-soft",
+          "text-xs font-semibold uppercase tracking-[0.25em]",
+          light ? "text-gold" : "text-primary-soft",
         )}
       >
-        <span className="h-px w-6 bg-gold" aria-hidden="true" />
         {eyebrow}
       </p>
       <h2
         className={cn(
-          "mt-3 text-balance text-3xl font-semibold leading-tight sm:text-4xl",
+          "mt-4 text-balance text-3xl font-medium leading-tight sm:text-4xl",
           light ? "text-primary-foreground" : "text-primary",
         )}
       >
@@ -44,7 +37,7 @@ export function SectionHeading({
       {description ? (
         <p
           className={cn(
-            "mt-4 text-base leading-relaxed sm:text-lg",
+            "mt-5 text-base leading-relaxed sm:text-lg",
             light ? "text-primary-foreground/75" : "text-muted-foreground",
           )}
         >

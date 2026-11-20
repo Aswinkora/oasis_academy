@@ -50,7 +50,7 @@ function AboutPage() {
           <SectionHeading eyebrow="Our values" title="What guides us every day" />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((v) => (
-              <div key={v.title} className="reveal rounded-3xl border bg-card p-7 shadow-soft">
+              <div key={v.title} className="reveal rounded-xl border bg-card p-7">
                 <v.icon className="h-8 w-8 text-gold" aria-hidden="true" />
                 <h3 className="mt-4 text-xl font-semibold text-primary">{v.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{v.text}</p>

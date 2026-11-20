@@ -7,7 +7,7 @@ import { SectionHeading } from "./SectionHeading";
 export function TestimonialsSection() {
   const hasPlaceholders = testimonials.some((t) => t.isPlaceholder);
   return (
-    <section className="bg-secondary py-20 sm:py-24">
+    <section className="py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Parent & student feedback"
@@ -18,17 +18,17 @@ export function TestimonialsSection() {
               : "Kind words from the parents and students of Oasis Academy."
           }
         />
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div className="mt-16 grid gap-10 md:grid-cols-3">
           {testimonials.map((t, i) => (
             <figure
               key={i}
-              className="reveal relative flex flex-col rounded-3xl border bg-card p-7 shadow-soft"
+              className="reveal relative flex flex-col border-t pt-8"
             >
-              <Quote className="h-8 w-8 text-gold" aria-hidden="true" />
-              <blockquote className="mt-4 flex-1 text-base leading-relaxed text-foreground/85">
+              <Quote className="h-6 w-6 text-gold" strokeWidth={1.5} aria-hidden="true" />
+              <blockquote className="mt-5 flex-1 font-display text-lg leading-relaxed text-foreground/85">
                 <Editable value={t.quote} />
               </blockquote>
-              <figcaption className="mt-6 border-t pt-4">
+              <figcaption className="mt-6">
                 <p className="font-semibold text-primary">
                   <Editable value={t.name} />
                 </p>
@@ -37,7 +37,7 @@ export function TestimonialsSection() {
                 </p>
               </figcaption>
               {t.isPlaceholder ? (
-                <span className="absolute right-5 top-5 rounded-full bg-gold-soft px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold-foreground">
+                <span className="absolute right-0 top-8 rounded-full bg-gold-soft px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-gold-foreground">
                   Sample
                 </span>
               ) : null}

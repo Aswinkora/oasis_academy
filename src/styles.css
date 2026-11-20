@@ -9,7 +9,7 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * OASIS ACADEMY design system — navy, white and golden yellow.
+ * OASIS ACADEMY design system — warm light cream, forest green and a soft ochre accent.
  * All colors are oklch tokens; components only use semantic classes.
  */
 
@@ -47,8 +47,8 @@
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
   --color-gold-foreground: var(--gold-foreground);
-  --color-navy-deep: var(--navy-deep);
-  --color-navy-soft: var(--navy-soft);
+  --color-primary-deep: var(--primary-deep);
+  --color-primary-soft: var(--primary-soft);
   --color-whatsapp: var(--whatsapp);
   --color-whatsapp-foreground: var(--whatsapp-foreground);
   --color-success: var(--success);
@@ -72,49 +72,47 @@
 }
 
 :root {
-  --radius: 0.875rem;
-  --background: oklch(0.988 0.005 85);
-  --foreground: oklch(0.23 0.055 263);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.23 0.055 263);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.23 0.055 263);
-  --primary: oklch(0.3 0.095 263);
-  --primary-foreground: oklch(0.99 0.004 85);
-  --secondary: oklch(0.96 0.022 88);
-  --secondary-foreground: oklch(0.27 0.08 263);
-  --muted: oklch(0.96 0.008 263);
-  --muted-foreground: oklch(0.47 0.035 263);
-  --accent: oklch(0.94 0.06 90);
-  --accent-foreground: oklch(0.27 0.08 263);
+  --radius: 0.5rem;
+  --background: oklch(0.975 0.018 88);
+  --foreground: oklch(0.27 0.035 155);
+  --card: oklch(0.99 0.01 88);
+  --card-foreground: oklch(0.27 0.035 155);
+  --popover: oklch(0.99 0.01 88);
+  --popover-foreground: oklch(0.27 0.035 155);
+  --primary: oklch(0.42 0.075 155);
+  --primary-foreground: oklch(0.98 0.015 88);
+  --secondary: oklch(0.945 0.028 85);
+  --secondary-foreground: oklch(0.36 0.065 155);
+  --muted: oklch(0.95 0.018 88);
+  --muted-foreground: oklch(0.5 0.03 145);
+  --accent: oklch(0.93 0.04 85);
+  --accent-foreground: oklch(0.36 0.065 155);
   --destructive: oklch(0.56 0.21 27);
-  --destructive-foreground: oklch(0.99 0.004 85);
-  --border: oklch(0.91 0.014 263);
-  --input: oklch(0.88 0.018 263);
-  --ring: oklch(0.78 0.15 84);
+  --destructive-foreground: oklch(0.98 0.015 88);
+  --border: oklch(0.89 0.022 85);
+  --input: oklch(0.86 0.026 85);
+  --ring: oklch(0.55 0.08 155);
 
-  --gold: oklch(0.83 0.16 84);
-  --gold-soft: oklch(0.95 0.06 90);
-  --gold-foreground: oklch(0.24 0.06 263);
-  --navy-deep: oklch(0.2 0.07 264);
-  --navy-soft: oklch(0.38 0.09 262);
+  --gold: oklch(0.74 0.12 70);
+  --gold-soft: oklch(0.93 0.045 80);
+  --gold-foreground: oklch(0.27 0.045 60);
+  --primary-deep: oklch(0.3 0.05 155);
+  --primary-soft: oklch(0.52 0.07 150);
   --whatsapp: oklch(0.66 0.17 150);
   --whatsapp-foreground: oklch(0.99 0.004 85);
-  --success: oklch(0.56 0.14 152);
+  --success: oklch(0.55 0.12 150);
 
   --gradient-hero: linear-gradient(
-    115deg,
-    color-mix(in oklab, var(--navy-deep) 96%, transparent) 0%,
-    color-mix(in oklab, var(--primary) 85%, transparent) 48%,
-    color-mix(in oklab, var(--primary) 20%, transparent) 100%
+    90deg,
+    var(--background) 0%,
+    color-mix(in oklab, var(--background) 85%, transparent) 38%,
+    transparent 62%
   );
-  --gradient-navy: linear-gradient(160deg, var(--primary) 0%, var(--navy-deep) 100%);
-  --gradient-gold: linear-gradient(135deg, var(--gold) 0%, oklch(0.76 0.16 70) 100%);
+  --gradient-primary: linear-gradient(160deg, var(--primary) 0%, var(--primary-deep) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--gold) 0%, var(--gold) 100%);
 
-  --shadow-soft-value: 0 1px 2px color-mix(in oklab, var(--primary) 6%, transparent),
-    0 8px 24px -12px color-mix(in oklab, var(--primary) 18%, transparent);
-  --shadow-lift-value: 0 2px 4px color-mix(in oklab, var(--primary) 6%, transparent),
-    0 24px 48px -20px color-mix(in oklab, var(--primary) 35%, transparent);
+  --shadow-soft-value: 0 1px 2px color-mix(in oklab, var(--primary) 5%, transparent);
+  --shadow-lift-value: 0 12px 32px -16px color-mix(in oklab, var(--primary) 22%, transparent);
   --shadow-gold-value: 0 10px 30px -10px color-mix(in oklab, var(--gold) 70%, transparent);
 
   --chart-1: oklch(0.646 0.222 41.116);
@@ -161,8 +159,8 @@
   background-image: var(--gradient-hero);
 }
 
-@utility bg-gradient-navy {
-  background-image: var(--gradient-navy);
+@utility bg-gradient-primary {
+  background-image: var(--gradient-primary);
 }
 
 @utility bg-gradient-gold {
@@ -173,7 +171,7 @@
   text-wrap: balance;
 }
 
-/* Subtle dotted pattern used on navy panels */
+/* Subtle dotted pattern used on dark panels */
 @utility bg-dots {
   background-image: radial-gradient(
     color-mix(in oklab, var(--primary-foreground) 14%, transparent) 1px,

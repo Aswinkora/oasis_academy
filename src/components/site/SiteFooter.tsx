@@ -11,8 +11,7 @@ const socialIcons = { Facebook, Instagram, YouTube: Youtube } as const;
 export function SiteFooter() {
   const year = new Date().getFullYear();
   return (
-    <footer className="relative overflow-hidden bg-navy-deep text-primary-foreground">
-      <div className="pointer-events-none absolute inset-0 bg-dots opacity-40" aria-hidden="true" />
+    <footer className="relative overflow-hidden bg-primary-deep text-primary-foreground">
       <div className="relative mx-auto grid max-w-7xl gap-12 px-4 py-16 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="space-y-4">
           <div className="flex items-center gap-3">

@@ -90,7 +90,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Oasis Academy offers concept-based tuition for Classes 5 to 10 with individual attention, regular tests and revision.",
       },
       { name: "author", content: "Oasis Academy" },
-      { name: "theme-color", content: "#1b2a5c" },
+      { name: "theme-color", content: "#3b6b50" },
       { property: "og:site_name", content: "Oasis Academy" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
