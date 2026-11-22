@@ -1,10 +1,10 @@
-import hero from "@/assets/oasis-hero.jpg.asset.json";
-import heroTeacher from "@/assets/oasis-hero-teacher.jpg.asset.json";
-import about from "@/assets/oasis-about.jpg.asset.json";
-import science from "@/assets/oasis-gallery-science.jpg.asset.json";
-import study from "@/assets/oasis-gallery-study.jpg.asset.json";
-import doubt from "@/assets/oasis-gallery-doubt.jpg.asset.json";
-import event from "@/assets/oasis-gallery-event.jpg.asset.json";
+const hero = { url: "/images/oasis-hero.jpg" };
+const heroTeacher = { url: "/images/oasis-hero-teacher.jpg" };
+const about = { url: "/images/oasis-about.jpg" };
+const science = { url: "/images/oasis-gallery-science.jpg" };
+const study = { url: "/images/oasis-gallery-study.jpg" };
+const doubt = { url: "/images/oasis-gallery-doubt.jpg" };
+const event = { url: "/images/oasis-gallery-event.jpg" };
 
 export const images = {
   hero: heroTeacher.url,
