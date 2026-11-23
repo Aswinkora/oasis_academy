@@ -2,7 +2,7 @@
  * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
  * Keep every @import in this top block. Web fonts load via <link> in src/routes/__root.tsx.
  */
-@import "tailwindcss" source(none);
+@import "tailwindcss";
 @source "../src";
 @import "tw-animate-css";
 
@@ -71,7 +71,7 @@
   --shadow-gold: var(--shadow-gold-value);
 }
 
-:root {
+/* :root {
   --radius: 0.5rem;
   --background: oklch(0.975 0.018 88);
   --foreground: oklch(0.27 0.035 155);
@@ -128,7 +128,81 @@
   --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
+} */
+:root {
+  --radius: 0.5rem;
+
+  /* Warm Linen Cream Background */
+  --background: oklch(0.982 0.012 85);           /* Soft warm cream */
+  --foreground: oklch(0.24 0.035 250);           /* Deep navy-charcoal for crisp reading */
+
+  --card: oklch(0.995 0.005 85);                 /* Pure ivory for cards */
+  --card-foreground: oklch(0.24 0.035 250);
+  --popover: oklch(0.995 0.005 85);
+  --popover-foreground: oklch(0.24 0.035 250);
+
+  /* Primary: Deep Academic Royal Navy (Graduation Cap) */
+  --primary: oklch(0.38 0.11 252);               /* Rich Royal Navy for buttons and main titles */
+  --primary-foreground: oklch(0.99 0.005 85);    /* Pure light text on buttons */
+  --primary-deep: oklch(0.28 0.08 252);          /* Deeper midnight navy for the footer */
+  --primary-soft: oklch(0.48 0.09 252);          /* Muted navy for subtitles */
+
+  /* Alternating Section Background */
+  --secondary: oklch(0.96 0.015 85);             /* Slightly warmer cream-tint for section bands */
+  --secondary-foreground: oklch(0.32 0.08 252);
+  --muted: oklch(0.955 0.012 85);
+  --muted-foreground: oklch(0.48 0.03 245);
+  --accent: oklch(0.94 0.02 85);
+  --accent-foreground: oklch(0.32 0.08 252);
+
+  /* Growth Green Accents (Brain / Mind Thrive) */
+  --gold: oklch(0.55 0.14 145);                  /* Refined growth green for badges & accents */
+  --gold-soft: oklch(0.94 0.04 140);             /* Soft mint-sage tint for pill tags */
+  --gold-foreground: oklch(0.28 0.08 145);       /* Legible dark green for tag text */
+
+  /* Borders & Inputs */
+  --border: oklch(0.90 0.015 85);
+  --input: oklch(0.88 0.018 85);
+  --ring: oklch(0.38 0.11 252);
+
+  /* Utility */
+  --destructive: oklch(0.56 0.21 27);
+  --destructive-foreground: oklch(0.98 0.015 88);
+  --whatsapp: oklch(0.66 0.17 150);
+  --whatsapp-foreground: oklch(0.99 0.004 85);
+  --success: oklch(0.55 0.14 145);
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(
+    90deg,
+    var(--background) 0%,
+    color-mix(in oklab, var(--background) 85%, transparent) 38%,
+    transparent 62%
+  );
+  --gradient-primary: linear-gradient(160deg, var(--primary) 0%, var(--primary-deep) 100%);
+  --gradient-gold: linear-gradient(135deg, var(--gold) 0%, color-mix(in oklab, var(--gold) 80%, black) 100%);
+
+  /* Soft refined shadows */
+  --shadow-soft-value: 0 1px 2px color-mix(in oklab, var(--primary) 5%, transparent);
+  --shadow-lift-value: 0 12px 32px -16px color-mix(in oklab, var(--primary) 18%, transparent);
+  --shadow-gold-value: 0 10px 30px -10px color-mix(in oklab, var(--gold) 40%, transparent);
+
+  /* Chart / Sidebar */
+  --chart-1: oklch(0.38 0.11 252);
+  --chart-2: oklch(0.55 0.14 145);
+  --chart-3: oklch(0.28 0.08 252);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.984 0.003 247.858);
+  --sidebar-foreground: oklch(0.129 0.042 264.695);
+  --sidebar-primary: oklch(0.38 0.11 252);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.968 0.007 247.896);
+  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-border: oklch(0.929 0.013 255.508);
+  --sidebar-ring: oklch(0.38 0.11 252);
 }
+
 
 @layer base {
   * {
