@@ -10,7 +10,7 @@ export function CtaBanner() {
         <div className="max-w-xl">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Admissions open</p>
           <h2 className="mt-3 text-balance text-3xl font-medium sm:text-4xl">
-            Give your child the support to learn today and lead tomorrow.
+            Give your child the support to let their mind thrive.
           </h2>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row">

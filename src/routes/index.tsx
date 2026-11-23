@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { AboutSection } from "@/components/site/AboutSection";
 import { ClassCard } from "@/components/site/ClassCard";
 import { CtaBanner } from "@/components/site/CtaBanner";
+import { FaqSection } from "@/components/site/FaqSection";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { TeachersSection } from "@/components/site/TeachersSection";
 import { TestimonialsSection } from "@/components/site/TestimonialsSection";
@@ -103,6 +104,7 @@ function HomePage() {
       <TeachersSection />
 
       <TestimonialsSection />
+      <FaqSection />
       <CtaBanner />
     </>
   );

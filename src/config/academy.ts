@@ -206,3 +206,19 @@ export function whatsappLink(message: string = academy.whatsappMessage): string 
   const number = academy.contact.whatsappNumber.replace(/\D/g, "");
   return number ? `https://wa.me/${number}?text=${text}` : `https://wa.me/?text=${text}`;
 }
+
+export type Faq = { question: string; answer: string };
+
+/** Parent FAQs shown on the home page. Edit answers to match how the academy works. */
+export const faqs: Faq[] = [
+  { question: "Which classes do you teach?", answer: "We offer tuition for students of Classes 5 to 10." },
+  { question: "How many students are in a batch?", answer: "[Batch size, e.g. up to 15 students]" },
+  { question: "Do you help students with doubts?", answer: "[How doubt-clearing works, e.g. after class or on request]" },
+  { question: "Are there regular tests and updates for parents?", answer: "[How often tests are held and how parents are updated]" },
+  { question: "Can my child attend a demo class first?", answer: "[Yes / No, and how to book a demo class]" },
+];
+
+/** tel: link for the phone number, or undefined while it is still a placeholder. */
+export function phoneLink(): string | undefined {
+  return isPlaceholder(academy.contact.phone) ? undefined : `tel:${academy.contact.phone.replace(/[^0-9+]/g, "")}`;
+}
