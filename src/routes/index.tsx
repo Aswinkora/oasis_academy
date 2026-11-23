@@ -15,13 +15,13 @@ import { images } from "@/config/gallery";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Oasis Academy — Learn Today. Lead Tomorrow. | Tuition for Classes 5–10" },
+      { title: "Oasis Academy — We Let Your. Mind Thrive | Tuition for Classes 5–10" },
       {
         name: "description",
         content:
           "Oasis Academy is a tuition centre for Classes 5 to 10 offering concept-based learning, individual attention, regular tests and revision. Admissions open.",
       },
-      { property: "og:title", content: "Oasis Academy — Learn Today. Lead Tomorrow." },
+      { property: "og:title", content: "Oasis Academy — We Let Your Mind Thrive" },
       {
         property: "og:description",
         content: "Concept-based tuition for Classes 5 to 10 with individual attention and regular tests.",
@@ -52,9 +52,9 @@ function HomePage() {
               Welcome to Oasis Academy
             </p>
             <h1 className="animate-rise mt-6 text-balance text-5xl font-medium leading-[1.05] text-primary [animation-delay:80ms] sm:text-6xl lg:text-7xl">
-              Learn Today.
+              We Let Your
               <br />
-              <em className="text-primary-soft">Lead Tomorrow.</em>
+              <em className="text-primary-soft">Mind Thrive</em>
             </h1>
             <span className="animate-rise mt-8 block h-px w-16 bg-gold [animation-delay:120ms]" aria-hidden="true" />
             <p className="animate-rise mt-8 max-w-md text-lg leading-relaxed text-muted-foreground [animation-delay:160ms]">

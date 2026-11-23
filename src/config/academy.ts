@@ -9,7 +9,7 @@
 export const academy = {
   name: "OASIS ACADEMY",
   shortName: "Oasis Academy",
-  tagline: "Learn Today. Lead Tomorrow.",
+  tagline: "We Let Your. Mind Thrive.",
   intro:
     "A focused tuition centre for students of Classes 5 to 10, where clear concepts, steady practice and personal care help every learner grow in confidence.",
 
@@ -114,6 +114,27 @@ export type Teacher = {
   /** Imported photo URL. Leave undefined to show the initials placeholder. */
   photo?: string;
 };
+
+export const founders= [
+  {
+    name: "[Founder 1 Name]",
+    role: "Co-Founder & Senior Faculty",
+    subjects: "[e.g. Mathematics & Physics]",
+    qualification: "[e.g. M.Sc., B.Ed.]",
+    experience: "[e.g. 10+ Years Experience]",
+    message: "[Short vision quote on teaching philosophy]",
+    photo: undefined,
+  },
+  {
+    name: "[Founder 2 Name]",
+    role: "Co-Founder & Senior Faculty",
+    subjects: "[e.g. Chemistry & Biology / English]",
+    qualification: "[e.g. M.Sc., B.Ed.]",
+    experience: "[e.g. 8+ Years Experience]",
+    message: "[Short vision quote on teaching philosophy]",
+    photo: undefined,
+  },
+];
 
 export const teachers: Teacher[] = [
   {
