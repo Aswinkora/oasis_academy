@@ -15,10 +15,10 @@ export const academy = {
 
   contact: {
     address: "[Academy address — street, area, city, PIN code]",
-    phone: "[Phone number]",
+    phone: "+91 70341 09962",
     /** Digits only with country code, e.g. "919876543210". Leave empty until available. */
-    whatsappNumber: "",
-    whatsappDisplay: "[WhatsApp number]",
+    whatsappNumber: "917034109962",
+    whatsappDisplay: "+91 70341 09962",
     email: "[Email address]",
     openingHours: [
       { days: "[Monday – Friday]", time: "[Opening time – Closing time]" },
