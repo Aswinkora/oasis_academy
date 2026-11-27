@@ -13,27 +13,42 @@ export const academy = {
   intro:
     "A focused tuition centre for students of Classes 5 to 10, where clear concepts, steady practice and personal care help every learner grow in confidence.",
 
+  // contact: {
+  //   address: "Near Nagalassery Highschool & Opposite Petrol Pump, Vavanoor, Palakkad, Kerala 679533",
+  //   phone: "+91 90486 21118",
+  //   /** Digits only with country code, e.g. "919876543210". Leave empty until available. */
+  //   whatsappNumber: "919048621118",
+  //   whatsappDisplay: "+91 90486 21118",
+  //   email: "[Email address]",
+  //   openingHours: [
+  //     { days: "[Monday – Friday]", time: "[Opening time – Closing time]" },
+  //     { days: "[Saturday]", time: "[Opening time – Closing time]" },
+  //     { days: "[Sunday]", time: "[Open / Closed]" },
+  //   ],
+  //   /** Place name or full address used for the Google Map. Leave empty to show a placeholder. */
+  //   mapQuery: "",
+  // },
   contact: {
-    address: "[Academy address — street, area, city, PIN code]",
-    phone: "+91 70341 09962",
-    /** Digits only with country code, e.g. "919876543210". Leave empty until available. */
-    whatsappNumber: "917034109962",
-    whatsappDisplay: "+91 70341 09962",
-    email: "[Email address]",
-    openingHours: [
-      { days: "[Monday – Friday]", time: "[Opening time – Closing time]" },
-      { days: "[Saturday]", time: "[Opening time – Closing time]" },
-      { days: "[Sunday]", time: "[Open / Closed]" },
-    ],
-    /** Place name or full address used for the Google Map. Leave empty to show a placeholder. */
-    mapQuery: "",
-  },
+  address: "Near Nagalassery Highschool & Opposite Petrol Pump, Vavanoor, 679533",
+  phone: "+91 90486 21118",
+  whatsappNumber: "91 9048621118",
+  whatsappDisplay: "+91 9048621118",
+  email: "[Email address]",
+  openingHours: [
+    { days: "Monday – Friday", time: "8:00 AM – 6:00 PM" },
+    { days: "Saturday", time: "9:00 AM – 2:00 PM" },
+    { days: "Sunday", time: "Closed" },
+  ],
+  /** Landmark used for the interactive Google Map pin */
+  mapQuery: "10.766376, 76.143761",
+},
+
 
   whatsappMessage: "Hello Oasis Academy, I would like to know more about admissions.",
 
   social: [
-    { label: "Facebook", href: "" },
-    { label: "Instagram", href: "" },
+    { label: "Facebook", href: "https://www.instagram.com/oasis_academy2024?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" },
+    { label: "Instagram", href: "https://www.instagram.com/oasis_academy2024?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" },
     { label: "YouTube", href: "" },
   ],
 } as const;

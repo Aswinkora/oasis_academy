@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 import logoAsset from "@/assets/oasis-logo.png.asset.json";
 
 export function LogoMark({ className }: { className?: string }) {
-  return <img src={logoAsset.url} alt="" aria-hidden="true" className={cn("h-11 w-11 object-contain", className)} />;
+  return <img src="/images/logo.png"   alt="" aria-hidden="true" className={cn("h-11 w-11 object-contain", className)} />;
 }
 
 export function Logo({ light = false }: { light?: boolean }) {
