@@ -66,7 +66,7 @@ export function SiteFooter() {
         <div>
           <h2 className="font-sans text-sm font-semibold uppercase tracking-widest text-gold">Follow us</h2>
           <ul className="mt-4 flex gap-3">
-            {academy.social.map((s) => {
+            {academy.social.filter((s) =>Boolean(s.href)).map((s) => {
               const Icon = socialIcons[s.label as keyof typeof socialIcons];
               return (
                 <li key={s.label}>
@@ -83,7 +83,7 @@ export function SiteFooter() {
               );
             })}
           </ul>
-          <p className="mt-4 text-xs text-primary-foreground/50">Add your social media links in the academy details.</p>
+          {/* <p className="mt-4 text-xs text-primary-foreground/50">Add your social media links in the academy details.</p> */}
         </div>
       </div>
       <div className="relative border-t border-primary-foreground/10">

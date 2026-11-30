@@ -42,5 +42,24 @@ export const submitEnquiry = createServerFn({ method: "POST" })
       throw new Error("We couldn't send your enquiry right now. Please try again.");
     }
 
+      const webhookUrl = process.env["GOOGLE_SHEET_WEBHOOK_URL"];
+if (webhookUrl) {
+  try {
+    await fetch(webhookUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+  } catch (err) {
+    console.error("Failed to append to Google Sheet", err);
+  }
+}
+
+
     return { ok: true as const };
+
+
+    
   });
+
+

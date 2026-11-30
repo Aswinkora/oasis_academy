@@ -12,6 +12,8 @@ import { TestimonialsSection } from "@/components/site/TestimonialsSection";
 import { WhyChoose } from "@/components/site/WhyChoose";
 import { academy, classes } from "@/config/academy";
 import { images } from "@/config/gallery";
+import { GalleryGrid } from "@/components/site/GalleryGrid";
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -102,8 +104,29 @@ function HomePage() {
       <WhyChoose />
 
       <TeachersSection />
+            {/* Life at Oasis / Gallery Preview */}
+      <section className="py-20 sm:py-28">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Life at Oasis"
+            title="Moments from Our Academy"
+            description="A glimpse of our classroom test sessions, parent meetings, study tours, and student celebrations."
+          />
+          <div className="mt-12">
+            <GalleryGrid limit={6} showFilters={false} />
+          </div>
+          <div className="mt-12 text-center">
+            <Button asChild variant="outline-primary" size="lg">
+              <Link to="/gallery">
+                View All Photos & Moments <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
 
-      <TestimonialsSection />
+
+      {/* <TestimonialsSection /> */}
       {/* <FaqSection /> */}
       <CtaBanner />
     </>

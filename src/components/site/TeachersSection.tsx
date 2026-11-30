@@ -99,7 +99,7 @@ export function TeachersSection() {
                         <span className="flex h-16 w-16 items-center justify-center rounded-full border border-gold/40 bg-card">
                           <UserRound className="h-8 w-8 text-primary" aria-hidden="true" />
                         </span>
-                        <span className="text-xs font-medium">Photo coming soon</span>
+                        {/* <span className="text-xs font-medium">Photo coming soon</span> */}
                       </div>
                     )}
                   </div>
@@ -164,6 +164,7 @@ export function TeachersSection() {
                     <p className="mt-1 flex items-center gap-1.5 text-[11px] text-muted-foreground">
                       <GraduationCap className="h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
                       <Editable value={t.qualification} />
+                      <Editable value={t.experience} />
                     </p>
                   </div>
                 </div>

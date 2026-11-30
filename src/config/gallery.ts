@@ -25,10 +25,46 @@ export type GalleryItem = {
  * of classrooms, teaching activities and events.
  */
 export const gallery: GalleryItem[] = [
-  { src: hero.url, alt: "Teacher explaining maths on a whiteboard to students", caption: "Maths class in session", category: "Classroom" },
-  { src: science.url, alt: "Students doing a science experiment with a teacher", caption: "Hands-on science activity", category: "Activities" },
-  { src: study.url, alt: "Two students studying together with textbooks", caption: "Focused study time", category: "Classroom" },
-  { src: doubt.url, alt: "Teacher helping a student with a geometry problem", caption: "One-to-one doubt clearing", category: "Activities" },
-  { src: event.url, alt: "Students holding certificates at a celebration", caption: "Student achievement day", category: "Events" },
-  { src: about.url, alt: "Quiet study room with desks and bookshelves", caption: "Our learning space", category: "Classroom" },
+  {
+    src: "/images/gallary/weekendexam.png",
+    alt: "Students writing the SSLC weekend exam in the study hall at Oasis Academy",
+    caption: "SSLC Weekend Intensive Exam",
+    category: "Classroom",
+  },
+  {
+    src: "/images/gallary/parentsmeeting.png",
+    alt: "Teachers and parents interaction at Oasis Academy during the 8th and 9th grade parents meet",
+    caption: "Classes 8 & 9 Parents Meet",
+    category: "Activities",
+  },
+  {
+    src: "/images/gallary/trip.png",
+    alt: "Oasis Academy students and faculty group photo during the Vagamon study tour",
+    caption: "Vagamon Study Tour",
+    category: "Events",
+  },
+  {
+    src: "/images/gallary/result.png",
+    alt: "SSLC 100% result toppers congratulations announcement of Oasis Academy",
+    caption: "SSLC Toppers & 100% Victory",
+    category: "Events",
+  },
+  {
+    src: "/images/gallary/farewell.png",
+    alt: "Oasis Academy students and teachers gathering",
+    caption: "Oasis Academy Family",
+    category: "Events",
+  },
+  {
+    src: "/images/gallary/students.png",
+    alt: "Students enjoying during the study tour",
+    caption: "Study Tour Moments",
+    category: "Activities",
+  },
+  {
+    src: "/images/gallary/vagamon.png",
+    alt: "Vavanoor to Vagamon Oasis Academy study trip announcement",
+    caption: "Vavanoor to Vagamon Trip",
+    category: "Activities",
+  },
 ];

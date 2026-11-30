@@ -33,7 +33,7 @@ export const academy = {
   phone: "+91 90486 21118",
   whatsappNumber: "91 9048621118",
   whatsappDisplay: "+91 9048621118",
-  email: "[Email address]",
+  email: "oasisacademyvavanoor@gmail.com",
   openingHours: [
     { days: "Monday – Friday", time: "8:00 AM – 6:00 PM" },
     { days: "Saturday", time: "9:00 AM – 2:00 PM" },
@@ -47,7 +47,7 @@ export const academy = {
   whatsappMessage: "Hello Oasis Academy, I would like to know more about admissions.",
 
   social: [
-    { label: "Facebook", href: "https://www.instagram.com/oasis_academy2024?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" },
+    { label: "Facebook", href: "" },
     { label: "Instagram", href: "https://www.instagram.com/oasis_academy2024?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" },
     { label: "YouTube", href: "" },
   ],
@@ -130,51 +130,81 @@ export type Teacher = {
   photo?: string;
 };
 
-export const founders= [
+export const founders = [
   {
-    name: "[Founder 1 Name]",
-    role: "Co-Founder & Senior Faculty",
-    subjects: "[e.g. Mathematics & Physics]",
-    qualification: "[e.g. M.Sc., B.Ed.]",
-    experience: "[e.g. 10+ Years Experience]",
-    message: "[Short vision quote on teaching philosophy]",
+    name: "Aswathi M",
+    role: "Founder of Oasis Academy",
+    subjects: "English Faculty",
+    qualification: "M.A., M.Ed., KTET 2 & 3",
+    experience: "9 Years Experience",
+    message: "Nurturing young minds, inspiring confidence, and shaping bright futures through dedicated guidance.",
     photo: undefined,
   },
   {
-    name: "[Founder 2 Name]",
-    role: "Co-Founder & Senior Faculty",
-    subjects: "[e.g. Chemistry & Biology / English]",
-    qualification: "[e.g. M.Sc., B.Ed.]",
-    experience: "[e.g. 8+ Years Experience]",
-    message: "[Short vision quote on teaching philosophy]",
+    name: "Anju M P",
+    role: "Founder of Oasis Academy",
+    subjects: "Biology Faculty",
+    qualification: "M.Sc., B.Ed., SET, KTET",
+    experience: "7 Years Experience",
+    message: "Together, we learn, inspire, and grow — one team, one vision, endless possibilities.",
     photo: undefined,
   },
 ];
 
 export const teachers: Teacher[] = [
   {
-    name: "[Teacher name]",
-    subjects: "[Mathematics]",
-    qualification: "[Qualification, e.g. M.Sc., B.Ed.]",
-    experience: "[Years of teaching experience]",
+    name: "Anupama",
+    subjects: "Physics",
+    qualification: "M.Sc.",
+    experience: "2 Years Experience",
   },
   {
-    name: "[Teacher name]",
-    subjects: "[Science]",
-    qualification: "[Qualification]",
-    experience: "[Years of teaching experience]",
+    name: "Rekha C P",
+    subjects: "Chemistry",
+    qualification: "B.Sc., B.Ed.",
+    experience: "7 Years Experience",
   },
   {
-    name: "[Teacher name]",
-    subjects: "[English]",
-    qualification: "[Qualification]",
-    experience: "[Years of teaching experience]",
+    name: "Deepthi V K",
+    subjects: "Chemistry",
+    qualification: "B.Sc., B.Ed., KTET",
+    experience: "6 Years Experience",
   },
   {
-    name: "[Teacher name]",
-    subjects: "[Social Studies]",
-    qualification: "[Qualification]",
-    experience: "[Years of teaching experience]",
+    name: "Sathi K P",
+    subjects: "Mathematics",
+    qualification: "B.Sc., B.Ed., KTET",
+    experience: "7 Years Experience",
+  },
+  {
+    name: "Anagha P P",
+    subjects: "Mathematics (UP)",
+    qualification: "D.El.Ed., KTET",
+    experience: "6 Months Experience",
+  },
+  {
+    name: "Maya Raj",
+    subjects: "Hindi",
+    qualification: "B.Ed., KTET",
+    experience: "8 Years Experience",
+  },
+  {
+    name: "Rashida V S",
+    subjects: "Geography",
+    qualification: "M.A., B.Ed.",
+    experience: "1 Year Experience",
+  },
+  {
+    name: "Shamsiya Farhana M",
+    subjects: "Geography",
+    qualification: "Human Resource Management",
+    experience: "3 Years Experience",
+  },
+  {
+    name: "Uthara V D",
+    subjects: "History",
+    qualification: "B.A., M.A.",
+    experience: "1 Year Experience",
   },
 ];
 
