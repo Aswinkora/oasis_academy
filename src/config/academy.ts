@@ -29,7 +29,7 @@ export const academy = {
   //   mapQuery: "",
   // },
   contact: {
-  address: "Near Nagalassery Highschool & Opposite Petrol Pump, Vavanoor, 679533",
+  address: "Near Nagalassery Highschool & Opposite Petrol Pump, Vavanoor, Palakkad, Kerala 679533",
   phone: "+91 90486 21118",
   whatsappNumber: "91 9048621118",
   whatsappDisplay: "+91 9048621118",

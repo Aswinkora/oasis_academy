@@ -13,12 +13,13 @@ export const Route = createFileRoute("/admission")({
   validateSearch: searchSchema,
   head: () => ({
     meta: [
-      { title: "Admission Enquiry — Oasis Academy" },
+      { title: "Admissions Open 2026 — Oasis Academy Vavanoor" },
       {
         name: "description",
-        content: "Send an admission enquiry to Oasis Academy for Classes 5 to 10. Our team will get back to you soon.",
+        content:
+          "Enrol your child at Oasis Academy, Vavanoor for Classes 5 to 10. Individual attention, experienced faculty, and regular mock exams.",
       },
-      { property: "og:title", content: "Admission Enquiry — Oasis Academy" },
+      { property: "og:title", content: "Admissions Open — Oasis Academy Vavanoor" },
       { property: "og:description", content: "Enquire about admission for Classes 5 to 10." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

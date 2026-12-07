@@ -9,16 +9,16 @@ import { classes } from "@/config/academy";
 export const Route = createFileRoute("/classes")({
   head: () => ({
     meta: [
-      { title: "Classes 5 to 10 — Subjects & Programmes | Oasis Academy" },
+      { title: "Tuition Classes 5 to 10 & SSLC Coaching — Oasis Academy Vavanoor" },
       {
         name: "description",
         content:
-          "Explore Oasis Academy's tuition for Classes 5, 6, 7, 8, 9 and 10 — subjects covered, learning focus and how each class is taught.",
+          "Explore tuition programmes for Classes 5 to 10 in Vavanoor. Morning batches for high school (8–10) and evening batches for UP school (5–7).",
       },
-      { property: "og:title", content: "Classes 5 to 10 at Oasis Academy" },
+      { property: "og:title", content: "Classes 5 to 10 & SSLC Tuition — Oasis Academy" },
       {
         property: "og:description",
-        content: "Subjects and learning focus for every class from 5 to 10.",
+        content: "Subjects, batches and learning focus for Classes 5–10 in Vavanoor.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

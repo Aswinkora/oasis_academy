@@ -15,6 +15,8 @@ export const Route = createFileRoute("/gallery")({
       { property: "og:title", content: "Oasis Academy Gallery" },
       { property: "og:description", content: "Classrooms, teaching activities and academy events." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "/images/gallary/weekendexam.png" },
+      { property: "og:image:alt", content: "Oasis Academy classroom and student activities" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),

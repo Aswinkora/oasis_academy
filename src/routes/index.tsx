@@ -18,21 +18,56 @@ import { GalleryGrid } from "@/components/site/GalleryGrid";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Oasis Academy — We Let Your. Mind Thrive | Tuition for Classes 5–10" },
+      { title: "Oasis Academy — Tuition Centre in Vavanoor | Classes 5 to 10 & SSLC" },
       {
         name: "description",
         content:
-          "Oasis Academy is a tuition centre for Classes 5 to 10 offering concept-based learning, individual attention, regular tests and revision. Admissions open.",
+          "Premier tuition centre in Vavanoor (near Nagalassery High school) for Classes 5 to 10.Expert teachers,individual attention,SSLC coachin,and regular test series.",
       },
-      { property: "og:title", content: "Oasis Academy — We Let Your Mind Thrive" },
+      { property: "og:title", content: "Oasis Academy — Tuition Centre in Vavanoor | Classes 5 to 10" },
       {
         property: "og:description",
-        content: "Concept-based tuition for Classes 5 to 10 with individual attention and regular tests.",
+        content: "Concept-based tuition for Classes 5 to SSLC near Nagalassery High School, Vavanoor.Admission open.",
       },
       { property: "og:type", content: "website" },
+      {property: "og:url", content:"https://oasis-academy-azure.vercel.app/"  },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-  }),
+ scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "EducationalOrganization",
+          "name": "Oasis Academy",
+          "description": "Tuition centre in Vavanoor for Classes 5 to 10 and SSLC.",
+          "url": "https://oasis-academy-azure.vercel.app",
+          "telephone": "+919048621118",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Near Nagalassery High School, Opposite Petrol Pump",
+            "addressLocality": "Vavanoor",
+            "postalCode": "679533",
+            "addressRegion": "Kerala",
+            "addressCountry": "IN"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "08:00",
+              "closes": "09:30"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              "opens": "16:00",
+              "closes": "17:30"
+            }
+          ]
+        }),
+      },
+    ]  }),
   component: HomePage,
 });
 

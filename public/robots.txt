@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://oasis-academy-azure.vercel.app/sitemap.xml

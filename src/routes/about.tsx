@@ -23,6 +23,8 @@ export const Route = createFileRoute("/about")({
         content: "Our teaching approach, learning environment and educational goals for Classes 5 to 10.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "/images/oasis-about.jpg" },
+      { property: "og:image:alt", content: "Oasis Academy learning environment" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),

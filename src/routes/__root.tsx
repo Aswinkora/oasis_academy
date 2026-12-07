@@ -16,6 +16,7 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { CallButton } from "@/components/site/CallButton";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { academy } from "@/config/academy";
 
 function NotFoundComponent() {
   return (
@@ -92,9 +93,53 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "Oasis Academy" },
       { name: "theme-color", content: "#3b6b50" },
+      { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+      { name: "googlebot", content: "index, follow, max-image-preview:large, max-snippet:-1" },
+      { property: "og:locale", content: "en_IN" },
       { property: "og:site_name", content: "Oasis Academy" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@type": "EducationalOrganization",
+          name: academy.name,
+          alternateName: academy.shortName,
+          description: academy.intro,
+          telephone: academy.contact.phone,
+          email: academy.contact.email,
+          logo: "/favicon.png",
+          image: "/images/oasis-hero-teacher.jpg",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Near Nagalassery Highschool & Opposite Petrol Pump",
+            addressLocality: "Vavanoor",
+            addressRegion: "Kerala",
+            postalCode: "679533",
+            addressCountry: "IN",
+          },
+          geo: {
+            "@type": "GeoCoordinates",
+            latitude: 10.766376,
+            longitude: 76.143761,
+          },
+          openingHoursSpecification: [
+            {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+              opens: "08:00",
+              closes: "18:00",
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              dayOfWeek: "Saturday",
+              opens: "09:00",
+              closes: "14:00",
+            },
+          ],
+          sameAs: academy.social.map((item) => item.href).filter(Boolean),
+        },
+      },
     ],
     links: [
       {

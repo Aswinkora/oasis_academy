@@ -9,13 +9,14 @@ import { whatsappLink } from "@/config/academy";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Us — Oasis Academy" },
+      { title: "Contact & Location — Oasis Academy Vavanoor, Palakkad" },
       {
         name: "description",
-        content: "Get in touch with Oasis Academy — address, phone, WhatsApp, email, opening hours and map location.",
+        content:
+          "Find Oasis Academy opposite the petrol pump near Nagalassery High School, Vavanoor. Call +91 90486 21118 or message on WhatsApp.",
       },
-      { property: "og:title", content: "Contact Oasis Academy" },
-      { property: "og:description", content: "Address, phone, WhatsApp, email and opening hours." },
+      { property: "og:title", content: "Contact Oasis Academy Vavanoor" },
+      { property: "og:description", content: "Address, phone, WhatsApp and map directions." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
