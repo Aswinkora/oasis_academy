@@ -1,3 +1,204 @@
+// import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+// import {
+//   Outlet,
+//   Link,
+//   createRootRouteWithContext,
+//   useRouter,
+//   HeadContent,
+//   Scripts,
+//   type ErrorComponentProps,
+// } from "@tanstack/react-router";
+// import { useEffect, type ReactNode } from "react";
+
+// import appCss from "../styles.css?url";
+// import { SiteFooter } from "@/components/site/SiteFooter";
+// import { SiteHeader } from "@/components/site/SiteHeader";
+// import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+// import { CallButton } from "@/components/site/CallButton";
+// import { reportLovableError } from "../lib/lovable-error-reporting";
+// import { academy } from "@/config/academy";
+
+// function NotFoundComponent() {
+//   return (
+//     <div className="flex min-h-screen items-center justify-center bg-background px-4">
+//       <div className="max-w-md text-center">
+//         <h1 className="text-7xl font-bold text-foreground">404</h1>
+//         <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+//         <p className="mt-2 text-sm text-muted-foreground">
+//           The page you're looking for doesn't exist or has been moved.
+//         </p>
+//         <div className="mt-6">
+//           <Link
+//             to="/"
+//             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+//           >
+//             Go home
+//           </Link>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// }
+
+// function ErrorComponent({ error, reset }: ErrorComponentProps) {
+//   console.error(error);
+//   const router = useRouter();
+//   useEffect(() => {
+//     reportLovableError(error, { boundary: "tanstack_root_error_component" });
+//   }, [error]);
+
+//   return (
+//     <div className="flex min-h-screen items-center justify-center bg-background px-4">
+//       <div className="max-w-md text-center">
+//         <h1 className="text-xl font-semibold tracking-tight text-foreground">
+//           This page didn't load
+//         </h1>
+//         <p className="mt-2 text-sm text-muted-foreground">
+//           Something went wrong on our end. You can try refreshing or head back home.
+//         </p>
+//         <div className="mt-6 flex flex-wrap justify-center gap-2">
+//           <button
+//             onClick={() => {
+//               router.invalidate();
+//               reset();
+//             }}
+//             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+//           >
+//             Try again
+//           </button>
+//           <a
+//             href="/"
+//             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+//           >
+//             Go home
+//           </a>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// }
+
+// export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+//   head: () => ({
+//     // Each content route, / included, sets its own head(). Never add og:image or
+//     // twitter:image here: every page without its own would inherit the root's preview image.
+//     meta: [
+//       { charSet: "utf-8" },
+//       { name: "viewport", content: "width=device-width, initial-scale=1" },
+//       { title: "Oasis Academy — Tuition for Classes 5 to 10" },
+//       {
+//         name: "description",
+//         content:
+//           "Oasis Academy offers concept-based tuition for Classes 5 to 10 with individual attention, regular tests and revision.",
+//       },
+//       { name: "author", content: "Oasis Academy" },
+//       { name: "theme-color", content: "#3b6b50" },
+//       { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
+//       { name: "googlebot", content: "index, follow, max-image-preview:large, max-snippet:-1" },
+//       { property: "og:locale", content: "en_IN" },
+//       { property: "og:site_name", content: "Oasis Academy" },
+//       { property: "og:type", content: "website" },
+//       { name: "twitter:card", content: "summary_large_image" },
+//       {
+//         "script:ld+json": {
+//           "@context": "https://schema.org",
+//           "@type": "EducationalOrganization",
+//           name: academy.name,
+//           alternateName: academy.shortName,
+//           description: academy.intro,
+//           telephone: academy.contact.phone,
+//           email: academy.contact.email,
+//           logo: "/favicon.png",
+//           image: "/images/oasis-hero-teacher.jpg",
+//           address: {
+//             "@type": "PostalAddress",
+//             streetAddress: "Near Nagalassery Highschool & Opposite Petrol Pump",
+//             addressLocality: "Vavanoor",
+//             addressRegion: "Kerala",
+//             postalCode: "679533",
+//             addressCountry: "IN",
+//           },
+//           geo: {
+//             "@type": "GeoCoordinates",
+//             latitude: 10.766376,
+//             longitude: 76.143761,
+//           },
+//           openingHoursSpecification: [
+//             {
+//               "@type": "OpeningHoursSpecification",
+//               dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+//               opens: "08:00",
+//               closes: "18:00",
+//             },
+//             {
+//               "@type": "OpeningHoursSpecification",
+//               dayOfWeek: "Saturday",
+//               opens: "09:00",
+//               closes: "14:00",
+//             },
+//           ],
+//           sameAs: academy.social.map((item) => item.href).filter(Boolean),
+//         },
+//       },
+//     ],
+//     links: [
+//       {
+//         rel: "stylesheet",
+//         href: appCss,
+//       },
+//       { rel: "icon", href: "/favicon.png", type: "image/png" },
+//       { rel: "preconnect", href: "https://fonts.googleapis.com" },
+//       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+//       {
+//         rel: "stylesheet",
+//         href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+//       },
+//     ],
+//   }),
+//   shellComponent: RootShell,
+//   component: RootComponent,
+//   notFoundComponent: NotFoundComponent,
+//   errorComponent: ErrorComponent,
+// });
+
+// function RootShell({ children }: { children: ReactNode }) {
+//   return (
+//     <html lang="en">
+//       <head>
+//         <HeadContent />
+//       </head>
+//       <body>
+//         {children}
+//         <Scripts />
+//       </body>
+//     </html>
+//   );
+// }
+
+// function RootComponent() {
+//   const { queryClient } = Route.useRouteContext();
+
+//   return (
+//     <QueryClientProvider client={queryClient}>
+//       <a
+//         href="#main"
+//         className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-gold focus:px-4 focus:py-2 focus:text-gold-foreground"
+//       >
+//         Skip to content
+//       </a>
+//       <SiteHeader />
+//       <main id="main">
+//         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+//         <Outlet />
+//       </main>
+//       <SiteFooter />
+//       <WhatsAppButton />
+//       <CallButton />
+//     </QueryClientProvider>
+//   );
+// }
+
+
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -102,6 +303,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         "script:ld+json": {
           "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "Oasis Academy",
+          alternateName: "Oasis Academy Vavanoor",
+          url: "https://oasis-academy-azure.vercel.app/",
+        },
+      },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
           "@type": "EducationalOrganization",
           name: academy.name,
           alternateName: academy.shortName,
@@ -197,3 +407,4 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
+
